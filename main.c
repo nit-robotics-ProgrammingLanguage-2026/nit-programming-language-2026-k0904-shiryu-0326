@@ -47,6 +47,6 @@ int main(void) {
     printf("%s", input_text);
 
     return 0;
-
+  
 }
  
